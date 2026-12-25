@@ -1,0 +1,2 @@
+# WorldForge experimental backend
+Run on a CUDA GPU host with Python, install requirements, then run `uvicorn server:app --host 127.0.0.1 --port 8000` from this directory. Review model license first. This prototype is unauthenticated: do not expose it publicly without authentication, quotas, moderation and TLS. Standard SDXL output is only a panorama candidate; spherical conditioning, seam correction, upscaling and reconstruction are not implemented. Use worldforge.html with the backend URL.
