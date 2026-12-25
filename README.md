@@ -1,6 +1,6 @@
-# SpherForge 360
+# Vistora 360
 
-Capture reality. Forge new worlds.
+Turn moments into worlds.
 
 Three.js/WebXR browser prototype. Enable GitHub Pages in Settings > Pages > Deploy from a branch > main > / (root). Serve over HTTPS for camera and XR permissions.
 
